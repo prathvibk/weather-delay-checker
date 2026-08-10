@@ -1,0 +1,14 @@
+{
+  "name": "weather-delay-checker",
+  "version": "1.0.0",
+  "description": "Checks weather for each order's city (concurrently) and flags potential delivery delays using the OpenWeatherMap API.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js --demo"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
